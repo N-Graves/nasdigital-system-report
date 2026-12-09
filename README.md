@@ -1,5 +1,7 @@
 # nasdigital-system-report
 
+[![CI](https://github.com/N-Graves/nasdigital-system-report/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/nasdigital-system-report/actions/workflows/ci.yml)
+
 What the computer you are on will admit to — graphics card, processor threads, memory, screen,
 connection — formatted as plain text to paste into a support message. Runs in the browser and
 uploads nothing.
